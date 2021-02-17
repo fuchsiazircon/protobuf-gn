@@ -22,6 +22,30 @@
       },
       "revId": "6f831e46225ca3a2882d09130aa558162e8cd2a4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "49587130_4aa1889e",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 19891
+      },
+      "writtenOn": "2021-02-17T00:27:40Z",
+      "side": 1,
+      "message": "Found a way to do this using GN\u0027s secondary source feature. PTAL.",
+      "parentUuid": "d549b906_c284d0fe",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 12
+      },
+      "revId": "6f831e46225ca3a2882d09130aa558162e8cd2a4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
