@@ -46,6 +46,30 @@
       },
       "revId": "6f831e46225ca3a2882d09130aa558162e8cd2a4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ea0c107_268ce4ee",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T00:32:59Z",
+      "side": 1,
+      "message": "Great, that should work fine for cobalt. Thanks.",
+      "parentUuid": "49587130_4aa1889e",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 12
+      },
+      "revId": "6f831e46225ca3a2882d09130aa558162e8cd2a4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
