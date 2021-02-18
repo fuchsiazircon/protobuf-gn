@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "97a6ea5a_22841a73",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19891
+      },
+      "writtenOn": "2021-02-18T23:00:18Z",
+      "side": 1,
+      "message": "My plan is to reset third_party/protobuf to v3.8.0 and then work on the auto-roller.",
+      "revId": "a61223f8a0ae28a22191a0180d33af9bdd6ad75d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
