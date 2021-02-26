@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52bf7c9c_59ca0d6b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2021-02-26T05:11:53Z",
+      "side": 1,
+      "message": "I\u0027ll go mark my CL for the same to abandoned.",
+      "revId": "f866cfed32dc4058648a448bfff220b1a094cb8a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
