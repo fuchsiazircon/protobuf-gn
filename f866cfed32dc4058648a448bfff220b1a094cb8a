@@ -16,6 +16,24 @@
       "message": "I\u0027ll go mark my CL for the same to abandoned.",
       "revId": "f866cfed32dc4058648a448bfff220b1a094cb8a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "23719708_e4282cab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-02-26T05:25:59Z",
+      "side": 1,
+      "message": "Oh sorry didn\u0027t realize we raced.\nThanks for the +2!",
+      "parentUuid": "52bf7c9c_59ca0d6b",
+      "revId": "f866cfed32dc4058648a448bfff220b1a094cb8a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
