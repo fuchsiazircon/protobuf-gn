@@ -16,6 +16,29 @@
       "message": "Reviewers: ",
       "revId": "b76c3ce2bc34ca81f3f11a51665348e2b8df82ad",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "35c69b89_00778aa7",
+        "filename": "protoc_wrapper.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 46390
+      },
+      "writtenOn": "2021-04-20T13:53:24Z",
+      "side": 1,
+      "message": "these flag names look out of sync with https://fxrev.dev/517744\n\nI\u0027m seeing `--plugin-dependencies-info` and `--plugin-outputs` there, which I don\u0027t see here",
+      "range": {
+        "startLine": 93,
+        "startChar": 1,
+        "endLine": 98,
+        "endChar": 69
+      },
+      "revId": "b76c3ce2bc34ca81f3f11a51665348e2b8df82ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
