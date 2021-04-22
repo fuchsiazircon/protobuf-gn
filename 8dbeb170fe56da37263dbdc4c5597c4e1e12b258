@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20402cd4_3ea74480",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 47257
+      },
+      "writtenOn": "2021-04-22T21:24:20Z",
+      "side": 1,
+      "message": " Reviewers:\n\n 1. Thoughts on making this more fine-grained?\n   \n   There\u0027s no association information between outputs and proto files, so currently there\u0027s not a good way to determine which outputs are associated with which inputs. That can be changed by restructuring how the outputs are passed to the script - however, my understanding is that it shouldn\u0027t make a difference since the full action will be re-run, which will re-generate all protos in the action anyways.\n\n 2. Thoughts on reducing the number of (potentially redundant) arguments?\n\n   This update creates a situation where the depfile for plugin-specific dependencies and the depfile for proto imports are separate - in fact as written in patchset 1 it would be difficult to emit both depfiles, since only one depfile can be specified for the action and specifying the same --depfile and --plugin-depfile would cause the plugin depfile to be overwritten.\n\n  I\u0027m considering adding a check for depfile \u003d\u003d plugin_depfile and adding an `append` argument to the `Write*Depfile` functions to handle such a case. Similarly, --plugin-depfile-outputs and --depfile-outputs are likely redundant since (unless making a fine-grained change like above), those should be identical.\n\n",
+      "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
