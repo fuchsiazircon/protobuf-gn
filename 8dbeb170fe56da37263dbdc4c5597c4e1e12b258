@@ -16,6 +16,57 @@
       "message": " Reviewers:\n\n 1. Thoughts on making this more fine-grained?\n   \n   There\u0027s no association information between outputs and proto files, so currently there\u0027s not a good way to determine which outputs are associated with which inputs. That can be changed by restructuring how the outputs are passed to the script - however, my understanding is that it shouldn\u0027t make a difference since the full action will be re-run, which will re-generate all protos in the action anyways.\n\n 2. Thoughts on reducing the number of (potentially redundant) arguments?\n\n   This update creates a situation where the depfile for plugin-specific dependencies and the depfile for proto imports are separate - in fact as written in patchset 1 it would be difficult to emit both depfiles, since only one depfile can be specified for the action and specifying the same --depfile and --plugin-depfile would cause the plugin depfile to be overwritten.\n\n  I\u0027m considering adding a check for depfile \u003d\u003d plugin_depfile and adding an `append` argument to the `Write*Depfile` functions to handle such a case. Similarly, --plugin-depfile-outputs and --depfile-outputs are likely redundant since (unless making a fine-grained change like above), those should be identical.\n\n",
       "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85261693_0e3a0ba8",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-04-25T21:39:31Z",
+      "side": 1,
+      "message": "For consistency prefer \"$target_gen_dir/$target_name.d\" or \"${target_gen_dir}/${target_name}.d\"",
+      "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f4c63de7_22d81708",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-04-25T21:39:31Z",
+      "side": 1,
+      "message": "We have a bug with handling response files. See //build/config/BUILDCONFIG.gn, search for \"response_file_contents\".\nWe should investigate and fix the underlying issue. But in the meantime I worry that using the response file here masks any remaining hermeticity problems because it will automatically opt this action out of tracing.",
+      "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ec3d97e_85e7cee0",
+        "filename": "protoc_wrapper.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-04-25T21:39:31Z",
+      "side": 1,
+      "message": "Then how is the depfile still correct?\nShould be simple to add transitivity, just make a recursive call.\n\nBtw suddenly I wonder if protoc has a command line flag to discover all the transitive imports of a given proto. Looking at the code I think the answer is... maybe?\nhttps://github.com/protocolbuffers/protobuf/blob/3f5fc4df1de8e12b2235c3006593e22d6993c3f5/src/google/protobuf/compiler/command_line_interface.cc",
+      "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
