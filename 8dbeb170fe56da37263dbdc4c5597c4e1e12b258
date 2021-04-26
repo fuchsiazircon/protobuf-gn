@@ -90,6 +90,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "cad8a0e5_87ebf2aa",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-04-26T17:38:06Z",
+      "side": 1,
+      "message": "Please prefer generated_file to write_file, always.\nhttps://gn.googlesource.com/gn/+/master/docs/reference.md#func_generated_file\n\nwrite_file is handled inline at gen time and blocks concurrent gen on disk I/O. generated_file is parallelizable.",
+      "parentUuid": "5f4173f0_59116a8e",
+      "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8ec3d97e_85e7cee0",
         "filename": "protoc_wrapper.py",
         "patchSetId": 1
