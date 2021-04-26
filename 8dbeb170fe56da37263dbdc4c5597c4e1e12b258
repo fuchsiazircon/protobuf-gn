@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c0e50cf2_4a3945e4",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 47257
+      },
+      "writtenOn": "2021-04-26T14:20:08Z",
+      "side": 1,
+      "message": "Will fix.",
+      "parentUuid": "85261693_0e3a0ba8",
+      "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f4c63de7_22d81708",
         "filename": "proto_library.gni",
         "patchSetId": 1
@@ -54,6 +72,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5f4173f0_59116a8e",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 47257
+      },
+      "writtenOn": "2021-04-26T14:20:08Z",
+      "side": 1,
+      "message": "Ah! I wasn\u0027t aware of this! I can use a write_file instead here, will fix.",
+      "parentUuid": "f4c63de7_22d81708",
+      "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8ec3d97e_85e7cee0",
         "filename": "protoc_wrapper.py",
         "patchSetId": 1
@@ -65,6 +101,24 @@
       "writtenOn": "2021-04-25T21:39:31Z",
       "side": 1,
       "message": "Then how is the depfile still correct?\nShould be simple to add transitivity, just make a recursive call.\n\nBtw suddenly I wonder if protoc has a command line flag to discover all the transitive imports of a given proto. Looking at the code I think the answer is... maybe?\nhttps://github.com/protocolbuffers/protobuf/blob/3f5fc4df1de8e12b2235c3006593e22d6993c3f5/src/google/protobuf/compiler/command_line_interface.cc",
+      "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2ae62ce_457d0b75",
+        "filename": "protoc_wrapper.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 47257
+      },
+      "writtenOn": "2021-04-26T14:20:08Z",
+      "side": 1,
+      "message": "Correct, this is intended to fully handle transitive imports before it\u0027s a finalized CL.\n\nHowever, this sort of ties in to the \"fine-grained\" question above: Protoc *does* have an option to emit a make-compatible depfile for the protos themselves, however it only works when there is *exactly one* input proto, whereas here we pass the full library.\n\nThis makes me reconsider whether it would be worthwhile to refactor proto_library to invoke protoc only once per proto, and just iterate over all protos in a proto_library individually?",
+      "parentUuid": "8ec3d97e_85e7cee0",
       "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }

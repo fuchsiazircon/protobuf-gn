@@ -16,6 +16,24 @@
       "message": "Why do these need to be absolute paths?\nBtw the following expression is equivalent and slightly easier to understand I think:\noutputs \u003d rebase_path(protogens)",
       "revId": "0959043e9ef27e593d6104a3d62b768bc88cadf9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cea37642_9a4e1128",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 47257
+      },
+      "writtenOn": "2021-04-26T14:20:08Z",
+      "side": 0,
+      "message": "Ah, good point, will fix.",
+      "parentUuid": "7632e90f_5fb9f221",
+      "revId": "0959043e9ef27e593d6104a3d62b768bc88cadf9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
