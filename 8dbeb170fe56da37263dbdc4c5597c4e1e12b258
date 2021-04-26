@@ -139,6 +139,24 @@
       "parentUuid": "8ec3d97e_85e7cee0",
       "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f8b4246a_dd57cd9e",
+        "filename": "protoc_wrapper.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-04-26T17:40:11Z",
+      "side": 1,
+      "message": "If you\u0027re willing then please do, but note that there are 67 or so proto_library() invocations across multiple repos. Don\u0027t walk in without a concrete migration plan.",
+      "parentUuid": "a2ae62ce_457d0b75",
+      "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
