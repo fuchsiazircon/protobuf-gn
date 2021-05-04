@@ -34,6 +34,24 @@
       "parentUuid": "7632e90f_5fb9f221",
       "revId": "0959043e9ef27e593d6104a3d62b768bc88cadf9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f0f52f5_f1545a71",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 47257
+      },
+      "writtenOn": "2021-05-04T19:42:33Z",
+      "side": 0,
+      "message": "I\u0027m not sure what the intent of using absolute paths here was originally (I didn\u0027t add or modify this line), I\u0027ve removed the get_path_info(..., \"abspath\").",
+      "parentUuid": "cea37642_9a4e1128",
+      "revId": "0959043e9ef27e593d6104a3d62b768bc88cadf9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

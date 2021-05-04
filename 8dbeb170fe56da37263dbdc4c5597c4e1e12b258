@@ -53,6 +53,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a813a99_25cb011a",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 47257
+      },
+      "writtenOn": "2021-05-04T19:42:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c0e50cf2_4a3945e4",
+      "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f4c63de7_22d81708",
@@ -106,6 +124,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f45412d_01872ba0",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 47257
+      },
+      "writtenOn": "2021-05-04T19:42:33Z",
+      "side": 1,
+      "message": "Updated with generated_file",
+      "parentUuid": "cad8a0e5_87ebf2aa",
+      "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8ec3d97e_85e7cee0",
@@ -155,6 +191,24 @@
       "side": 1,
       "message": "If you\u0027re willing then please do, but note that there are 67 or so proto_library() invocations across multiple repos. Don\u0027t walk in without a concrete migration plan.",
       "parentUuid": "a2ae62ce_457d0b75",
+      "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f19f5052_62c4efef",
+        "filename": "protoc_wrapper.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 47257
+      },
+      "writtenOn": "2021-05-04T19:42:33Z",
+      "side": 1,
+      "message": "For now, updating this for transitive imports in the script.",
+      "parentUuid": "f8b4246a_dd57cd9e",
       "revId": "8dbeb170fe56da37263dbdc4c5597c4e1e12b258",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
