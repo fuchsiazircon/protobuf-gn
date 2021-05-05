@@ -34,6 +34,24 @@
       "parentUuid": "6875fcf4_8b888af5",
       "revId": "cf8184798b5f46cf7c55de3ad9105483b7e0a15a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "735136c4_c095ba3d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-05-05T17:41:50Z",
+      "side": 1,
+      "message": "PTAL\n\nBtw there\u0027s quite a few copies of nearly the same list of Cobalt OWNERS throughout the tree.\nhttps://source.corp.google.com/search?q\u003dfile:cobalt%20file:OWNERS\u0026ct\u003dos\u0026sq\u003dpackage:fuchsia\n\nIf you wanted I could replace all of those with `include /src/cobalt/OWNERS`.",
+      "parentUuid": "9e28f616_e9dcd397",
+      "revId": "cf8184798b5f46cf7c55de3ad9105483b7e0a15a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
