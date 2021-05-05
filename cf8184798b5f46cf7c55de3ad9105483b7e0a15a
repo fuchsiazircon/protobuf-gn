@@ -52,6 +52,24 @@
       "parentUuid": "9e28f616_e9dcd397",
       "revId": "cf8184798b5f46cf7c55de3ad9105483b7e0a15a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "06fb86c7_651253e0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-05-05T17:55:29Z",
+      "side": 1,
+      "message": "I didn\u0027t know you could reference OWNERS in a separate repository like this.\n\nThat would be helpful, thank you.",
+      "parentUuid": "735136c4_c095ba3d",
+      "revId": "cf8184798b5f46cf7c55de3ad9105483b7e0a15a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
