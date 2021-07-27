@@ -16,6 +16,29 @@
       "message": "For the record, this is used by https://fuchsia-review.googlesource.com/c/fuchsia/+/560544",
       "revId": "4439387d447be6038af443bc96cf1f50f398fddd",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9dd4534b_53dadf15",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 46390
+      },
+      "writtenOn": "2021-07-27T15:42:55Z",
+      "side": 1,
+      "message": "I think it would be easier to understand if `generate_go_grpc` and `generate_go` are mutually exclusive, i.e. at most one can be true at a time, and we can add asserts for that",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 40,
+        "endChar": 47
+      },
+      "revId": "4439387d447be6038af443bc96cf1f50f398fddd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
