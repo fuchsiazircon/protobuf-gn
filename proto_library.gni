@@ -31,6 +31,14 @@
 #   generate_go (optional, default false)
 #       Generate Go protobuf stubs.
 #
+#   generate_go_grpc (optional, default false)
+#       Should only be set if 'generate_go' is enabled. Set to true to
+#       generate a gRPC stub (e.g. foo.proto -> foo_grpc.pb.go) instead
+#       of a regular one (e.g. foo.proto -> foo.pb.go).
+#
+#       Note that it is not possible to build both sources in a single call,
+#       so you may need two target definitions.
+#
 #   cc_generator_options (optional)
 #       List of extra flags passed to the protocol compiler.  If you need to
 #       add an EXPORT macro to a protobuf's C++ header, set the
@@ -122,6 +130,10 @@ template("proto_library") {
 
   if (defined(invoker.generate_go)) {
     generate_go = invoker.generate_go
+    if (generate_go) {
+      generate_go_grpc =
+          defined(invoker.generate_go_grpc) && invoker.generate_go_grpc
+    }
   } else {
     generate_go = false
   }
@@ -218,7 +230,11 @@ template("proto_library") {
       protogens += [ "$py_out_dir/${proto_path}_pb2.py" ]
     }
     if (generate_go) {
-      protogens += [ "$go_out_dir/${proto_path}.pb.go" ]
+      if (generate_go_grpc) {
+        protogens += [ "$go_out_dir/${proto_path}_grpc.pb.go" ]
+      } else {
+        protogens += [ "$go_out_dir/${proto_path}.pb.go" ]
+      }
     }
     if (generate_with_plugin) {
       foreach(suffix, generator_plugin_suffixes) {
@@ -248,9 +264,13 @@ template("proto_library") {
     protoc_path = get_label_info(protoc_label, "root_out_dir") + "/protoc"
 
     if (generate_go) {
-      protoc_gen_go_label = "//third_party/golibs/google.golang.org/protobuf/cmd/protoc-gen-go($host_toolchain)"
-      protoc_gen_go_path =
-          get_label_info(protoc_gen_go_label, "root_out_dir") + "/protoc-gen-go"
+      if (generate_go_grpc) {
+        protoc_gen_go_label = "//third_party/golibs/google.golang.org/grpc/cmd/protoc-gen-go-grpc($host_toolchain)"
+      } else {
+        protoc_gen_go_label = "//third_party/golibs/google.golang.org/protobuf/cmd/protoc-gen-go($host_toolchain)"
+      }
+      protoc_gen_go_path = get_label_info(protoc_gen_go_label, "root_out_dir") +
+                           "/" + get_label_info(protoc_gen_go_label, "name")
     }
 
     # Depfile information.
