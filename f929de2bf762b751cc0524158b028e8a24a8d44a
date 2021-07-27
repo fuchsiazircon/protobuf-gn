@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "95af6732_9438062c",
+        "filename": "proto_library.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2021-07-27T22:25:24Z",
+      "side": 1,
+      "message": "missing period, should be on its own line like below?",
+      "revId": "f929de2bf762b751cc0524158b028e8a24a8d44a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
