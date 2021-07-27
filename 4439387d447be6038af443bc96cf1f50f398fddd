@@ -39,6 +39,30 @@
       },
       "revId": "4439387d447be6038af443bc96cf1f50f398fddd",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f35a00c5_ee04c965",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 37018
+      },
+      "writtenOn": "2021-07-27T16:04:53Z",
+      "side": 1,
+      "message": "Good point, I\u0027ll implement this!",
+      "parentUuid": "9dd4534b_53dadf15",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 40,
+        "endChar": 47
+      },
+      "revId": "4439387d447be6038af443bc96cf1f50f398fddd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
