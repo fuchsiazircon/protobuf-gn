@@ -16,6 +16,24 @@
       "message": "missing period, should be on its own line like below?",
       "revId": "f929de2bf762b751cc0524158b028e8a24a8d44a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c518c84_cafd2364",
+        "filename": "proto_library.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 37018
+      },
+      "writtenOn": "2021-07-28T01:11:06Z",
+      "side": 1,
+      "message": "Fixed. Thanks.",
+      "parentUuid": "95af6732_9438062c",
+      "revId": "f929de2bf762b751cc0524158b028e8a24a8d44a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
