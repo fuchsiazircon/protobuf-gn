@@ -22,6 +22,29 @@
       },
       "revId": "2a1d86c1f56df5b620e4cdc5b97057c44a4a0131",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6cfb7215_fbd99ed7",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-08-10T17:18:16Z",
+      "side": 1,
+      "message": "can we add a TODO(fxbug.dev/106177) to remove it once we roll the new clang?",
+      "range": {
+        "startLine": 67,
+        "startChar": 4,
+        "endLine": 67,
+        "endChar": 6
+      },
+      "revId": "2a1d86c1f56df5b620e4cdc5b97057c44a4a0131",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
