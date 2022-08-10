@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "51eac171_621ef224",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2022-08-10T17:16:39Z",
+      "side": 1,
+      "message": "Since this is temporary, we should add a TODO(fxbug.dev/106177) here to mark that.",
+      "range": {
+        "startLine": 67,
+        "startChar": 0,
+        "endLine": 67,
+        "endChar": 36
+      },
+      "revId": "2a1d86c1f56df5b620e4cdc5b97057c44a4a0131",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
