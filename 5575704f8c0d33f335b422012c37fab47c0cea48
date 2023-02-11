@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2388a746_396dbf18",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2023-02-11T01:00:55Z",
+      "side": 1,
+      "message": "can you talk about the motivation? this isn\u0027t really a general-purpose library, and we don\u0027t support building fuchsia on windows, so this omission isn\u0027t surprising.\n\nI\u0027m not opposed to accepting this patch, but capturing the impetus would be helpful.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 47
+      },
+      "revId": "5575704f8c0d33f335b422012c37fab47c0cea48",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
