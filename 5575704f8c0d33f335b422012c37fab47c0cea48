@@ -70,6 +70,30 @@
       },
       "revId": "5575704f8c0d33f335b422012c37fab47c0cea48",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac09c133_b8a1aa98",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 64749
+      },
+      "writtenOn": "2023-02-13T01:43:59Z",
+      "side": 1,
+      "message": "Yes, I don\u0027t have permission. Can you please submit it?",
+      "parentUuid": "51b5bb4c_5a9dd9b3",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 47
+      },
+      "revId": "5575704f8c0d33f335b422012c37fab47c0cea48",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
