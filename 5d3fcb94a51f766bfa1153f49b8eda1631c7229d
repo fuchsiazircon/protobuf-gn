@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0cd4993_74b83de6",
+        "filename": "src/test/meta/custom_options.cmx",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 64749
+      },
+      "writtenOn": "2023-02-15T23:19:33Z",
+      "side": 1,
+      "message": "Does this need to be \"src/test/custom_options_test\"?",
+      "range": {
+        "startLine": 3,
+        "startChar": 18,
+        "endLine": 3,
+        "endChar": 44
+      },
+      "revId": "5d3fcb94a51f766bfa1153f49b8eda1631c7229d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
