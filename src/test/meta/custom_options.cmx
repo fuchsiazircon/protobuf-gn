@@ -1,0 +1,5 @@
+{
+    "program": {
+        "binary": "test/custom_options_test"
+    }
+}
