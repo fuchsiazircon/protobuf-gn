@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "282d93f1_2960a5d7",
+        "filename": "src/test/meta/custom_options.cml",
+        "patchSetId": 3
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2023-02-16T16:37:56Z",
+      "side": 1,
+      "message": "I think you can delete this file - doesn\u0027t seem to be referenced anywhere.",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 1
+      },
+      "revId": "e0971b144b27fc0b8b0e7885243532ae1c0c7289",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

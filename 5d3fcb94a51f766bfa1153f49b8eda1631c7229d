@@ -70,6 +70,30 @@
       },
       "revId": "5d3fcb94a51f766bfa1153f49b8eda1631c7229d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "941ae4be_a0cfc4e7",
+        "filename": "src/test/meta/custom_options.cmx",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2023-02-16T16:37:56Z",
+      "side": 1,
+      "message": "Looks good. Do the new files need copyright headers?",
+      "parentUuid": "fa5a1853_4ee87529",
+      "range": {
+        "startLine": 3,
+        "startChar": 18,
+        "endLine": 3,
+        "endChar": 44
+      },
+      "revId": "5d3fcb94a51f766bfa1153f49b8eda1631c7229d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
