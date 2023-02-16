@@ -22,6 +22,30 @@
       },
       "revId": "5d3fcb94a51f766bfa1153f49b8eda1631c7229d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c75e177_80e8650c",
+        "filename": "src/test/meta/custom_options.cmx",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2023-02-16T01:05:03Z",
+      "side": 1,
+      "message": "No.\n\nBut this file needs to updated to CFv2 https://fuchsia.dev/reference/cml?hl\u003den\n\nAlso, could you add a \"tests\" group in the top-level BUILD.gn that public_deps on this target? Then we can hook it up to our build graph.",
+      "parentUuid": "c0cd4993_74b83de6",
+      "range": {
+        "startLine": 3,
+        "startChar": 18,
+        "endLine": 3,
+        "endChar": 44
+      },
+      "revId": "5d3fcb94a51f766bfa1153f49b8eda1631c7229d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
