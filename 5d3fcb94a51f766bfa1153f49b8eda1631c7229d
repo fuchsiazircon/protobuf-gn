@@ -46,6 +46,30 @@
       },
       "revId": "5d3fcb94a51f766bfa1153f49b8eda1631c7229d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa5a1853_4ee87529",
+        "filename": "src/test/meta/custom_options.cmx",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 64749
+      },
+      "writtenOn": "2023-02-16T16:10:52Z",
+      "side": 1,
+      "message": "Updated the CL. Not sure if my changes were correct though.",
+      "parentUuid": "0c75e177_80e8650c",
+      "range": {
+        "startLine": 3,
+        "startChar": 18,
+        "endLine": 3,
+        "endChar": 44
+      },
+      "revId": "5d3fcb94a51f766bfa1153f49b8eda1631c7229d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
