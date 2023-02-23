@@ -16,6 +16,23 @@
       "message": "testing underway at http://tqr/666912",
       "revId": "ec6b469bdf6b5a0b77a3d4d6f71b5482f7e5cab8",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6cc1dbb_e4090687",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 61854
+      },
+      "writtenOn": "2023-02-23T19:39:11Z",
+      "side": 1,
+      "message": "LGTM assuming tests pass on the integration CL",
+      "revId": "ec6b469bdf6b5a0b77a3d4d6f71b5482f7e5cab8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
