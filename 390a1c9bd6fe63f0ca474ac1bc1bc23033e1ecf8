@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "32d14798_4dc0cae0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 5030
+      },
+      "writtenOn": "2023-02-23T19:20:53Z",
+      "side": 1,
+      "message": "I don\u0027t follow this part of the constraints. Couldn\u0027t we use build-absolute paths (\"//third_party/protobuf/..\") instead of relative paths in the build rules?",
+      "revId": "390a1c9bd6fe63f0ca474ac1bc1bc23033e1ecf8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
