@@ -16,6 +16,24 @@
       "message": "i.e. here say //third_party/protobuf/src/test/custom_options.proto (or whatever the path is). GN will interpret that the same way no matter where the BUILD.gn file is or if it\u0027s a primary or secondary.",
       "revId": "5f87ef9990fc4f4ffd76b3f5b0138562178db8bc",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "293245f2_1a2eeaa0",
+        "filename": "BUILD.input.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 217,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2023-02-23T19:30:06Z",
+      "side": 0,
+      "message": "Acknowledged",
+      "parentUuid": "4be9f102_bdc8f452",
+      "revId": "5f87ef9990fc4f4ffd76b3f5b0138562178db8bc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

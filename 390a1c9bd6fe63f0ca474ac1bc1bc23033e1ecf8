@@ -51,6 +51,24 @@
       "message": "I see. You could work around this with a GN variable set by fuchsia and cobalt, but it\u0027s probably not worth it.",
       "revId": "390a1c9bd6fe63f0ca474ac1bc1bc23033e1ecf8",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b93df826_9e759be1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2023-02-23T19:30:06Z",
+      "side": 1,
+      "message": "I agree.",
+      "parentUuid": "b9fc0b9a_ffc5fa8d",
+      "revId": "390a1c9bd6fe63f0ca474ac1bc1bc23033e1ecf8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
