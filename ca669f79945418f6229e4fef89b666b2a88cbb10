@@ -16,6 +16,23 @@
       "message": "Tamir: I think you\u0027re the expert here, based on recent changes? 😊",
       "revId": "ca669f79945418f6229e4fef89b666b2a88cbb10",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bce6c967_38ca04aa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 65024
+      },
+      "writtenOn": "2023-05-17T17:44:32Z",
+      "side": 1,
+      "message": "A bird told me that Derek might be a better choice at the moment.  Thanks for looking!  (FYI asiva, no action expected.)",
+      "revId": "ca669f79945418f6229e4fef89b666b2a88cbb10",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
