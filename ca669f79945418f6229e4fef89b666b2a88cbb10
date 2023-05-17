@@ -33,6 +33,24 @@
       "message": "A bird told me that Derek might be a better choice at the moment.  Thanks for looking!  (FYI asiva, no action expected.)",
       "revId": "ca669f79945418f6229e4fef89b666b2a88cbb10",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbc9377c_2535f91d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 64749
+      },
+      "writtenOn": "2023-05-17T17:54:18Z",
+      "side": 1,
+      "message": "I only have permission to grant Code-Review+1, someone from the Fuchsia team will have to approve as well.",
+      "parentUuid": "bce6c967_38ca04aa",
+      "revId": "ca669f79945418f6229e4fef89b666b2a88cbb10",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
