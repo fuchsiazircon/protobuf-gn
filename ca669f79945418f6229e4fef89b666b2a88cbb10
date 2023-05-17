@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9b748b5_d9155566",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 65024
+      },
+      "writtenOn": "2023-05-17T17:43:11Z",
+      "side": 1,
+      "message": "Tamir: I think you\u0027re the expert here, based on recent changes? 😊",
+      "revId": "ca669f79945418f6229e4fef89b666b2a88cbb10",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
