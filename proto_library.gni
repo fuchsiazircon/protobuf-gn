@@ -219,7 +219,7 @@ template("proto_library") {
     descriptor_set_path_ = "${target_out_dir}/${target_name}.desc.pb"
   } else if (defined(invoker.generate_descriptor)) {
     descriptor_set_path_ =
-        "$root_gen_dir/" + 
+        "$root_gen_dir/" +
         rebase_path(proto_out_dir, "//") +
         invoker.generate_descriptor
   }
@@ -260,6 +260,7 @@ template("proto_library") {
   }
 
   generated_file("${target_name}_protoc_outputs") {
+    forward_variables_from(invoker,[    "applicable_licenses"])
     contents = rebase_path(protogens, root_build_dir)
     outputs = [ "${target_gen_dir}/${target_name}.protoc_output_info" ]
   }
@@ -269,6 +270,7 @@ template("proto_library") {
 
   # Generate protobuf stubs.
   action(action_name) {
+    forward_variables_from(invoker,[    "applicable_licenses"])
     visibility = []
     visibility = [ ":*" ]
     script = "//build/secondary/third_party/protobuf/protoc_wrapper.py"
@@ -430,6 +432,7 @@ template("proto_library") {
     static_library(_static_lib_name) {
       forward_variables_from(invoker,
                              [
+                               "applicable_licenses",
                                "defines",
                                "deps",
                                "testonly",
