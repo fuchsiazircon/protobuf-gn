@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2e450f9_ad997304",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-12-13T21:50:32Z",
+      "side": 1,
+      "message": "Let\u0027s submit after the weekend in case the change removing the PB use is reverted. Leaving this unresolved until then",
+      "revId": "554d2924bf4481eb42e51aa8327cb3c3da70c98e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
