@@ -54,6 +54,10 @@ visibility = [
   "//tools/integration/*",
   "//tools/testing/resultdb:*",
   "//tools/virtual_device/*",
+<<<<<<< PATCH SET (213e23 Allowlist third_party from vendor to use protobuf)
+  "//vendor/third_party/*",
+=======
+>>>>>>> BASE      (554d29 Remove vendor from third_party/protobuf visibility list)
 ]
 
 config("protobuf_config") {
