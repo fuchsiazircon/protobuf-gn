@@ -37,7 +37,6 @@ visibility = [
   "//src/lib/fidl_codec:*",
   "//src/performance/*",
   "//src/sensors/playback/*",
-  "//src/starnix/modules/perfetto-consumer:*",
   "//src/starnix/lib/perfetto:*",
   "//src/virtualization/*",
   "//third_party/golibs:*",
