@@ -51,6 +51,24 @@
       "parentUuid": "8eb76478_904a1809",
       "revId": "a915a71408250ac9f5d918108171ff6bf3afbe49",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b40c0eb_06ef2b14",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2024-12-18T22:01:23Z",
+      "side": 1,
+      "message": "Hey, FYI the change has merged!",
+      "parentUuid": "f27fc04b_3a59cdd2",
+      "revId": "a915a71408250ac9f5d918108171ff6bf3afbe49",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
