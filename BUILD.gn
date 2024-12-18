@@ -59,6 +59,10 @@ visibility = [
   "//tools/testing/resultdb:*",
   "//tools/virtual_device/*",
   "//vendor/third_party/*",
+<<<<<<< PATCH SET (6f2529 Add //vendor/google/* back to protobuf allowlist. )
+  "//vendor/google/*",
+=======
+>>>>>>> BASE      (b0bfbf Allowlist third_party from vendor to use protobuf)
 ]
 
 config("protobuf_config") {
