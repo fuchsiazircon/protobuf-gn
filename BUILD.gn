@@ -41,6 +41,7 @@ visibility = [
   "//src/lib/fidl_codec:*",
   "//src/performance/*",
   "//src/sensors/playback/*",
+  "//src/starnix/lib/perfetto:*",
   "//src/starnix/modules/perfetto-consumer:*",
   "//src/virtualization/*",
   "//third_party/golibs:*",
@@ -58,6 +59,7 @@ visibility = [
   "//tools/integration/*",
   "//tools/testing/resultdb:*",
   "//tools/virtual_device/*",
+
   # TODO(https://fxbug.dev/381128027): Remove this dependency when the usage of protobuf is
   # removed from vendor.
   "//vendor/*",
@@ -103,7 +105,7 @@ config("protobuf_warnings") {
       "-Wno-sign-compare",
       "-Wno-unused-function",
       "-Wno-unused-private-field",
-      "-Wno-deprecated-declarations", # Mac deprecated sprintf
+      "-Wno-deprecated-declarations",  # Mac deprecated sprintf
     ]
   }
 }
