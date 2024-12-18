@@ -16,6 +16,23 @@
       "message": "FYI (if you don\u0027t already know) these changes will need to be rolled manually. There\u0027s a separate visibility change that\u0027s in progress and we\u0027re resolving currently. Theses CLs will be blocked until that\u0027s done (b/381128027)",
       "revId": "a915a71408250ac9f5d918108171ff6bf3afbe49",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8eb76478_904a1809",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2024-12-18T20:49:06Z",
+      "side": 1,
+      "message": "Please wait https://fuchsia-review.git.corp.google.com/c/protobuf-gn/+/1176912 merged. Then rebase your change, run fx make-integration-patch to check your change.\n\nOnce the patch pass GI, you can update the protobuf-gn pin in the integration repo.",
+      "revId": "a915a71408250ac9f5d918108171ff6bf3afbe49",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
