@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfee2b8f_9f35f025",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-12-18T20:03:00Z",
+      "side": 1,
+      "message": "FYI (if you don\u0027t already know) these changes will need to be rolled manually. There\u0027s a separate visibility change that\u0027s in progress and we\u0027re resolving currently. Theses CLs will be blocked until that\u0027s done (b/381128027)",
+      "revId": "a915a71408250ac9f5d918108171ff6bf3afbe49",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
