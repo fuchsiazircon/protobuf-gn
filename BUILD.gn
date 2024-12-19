@@ -35,32 +35,22 @@ import("//third_party/protobuf/proto_library.gni")
 
 # Please do not add more entries to this list. Proto depends on abseil-cpp,
 # which is not intended to be widely used in Fuchsia platform components.
-visibility = [
+visibility_protobuf = [
   "$cobalt_root/*",
-  "//src/connectivity/bluetooth/testing/pandora/bt-pandora-server:*",
-  "//src/lib/fidl_codec:*",
-  "//src/performance/*",
-  "//src/sensors/playback/*",
-  "//src/starnix/lib/perfetto:*",
-  "//src/starnix/modules/perfetto-consumer:*",
-  "//src/virtualization/*",
-  "//third_party/golibs:*",
+  "//src/virtualization/third_party/vm_tools/BUILD.gn",
   "//third_party/grpc:*",
-  "//third_party/luci-go/*",
-  "//third_party/perfetto/*",
-  "//third_party/pigweed/*",
-  "//third_party/protobuf:*",
   "//third_party/spirv-tools:*",
   "//third_party/tink/*",
-  "//tools/bazel-docgen:*",
-  "//tools/build/fx-set:*",
-  "//tools/debug/covargs/*",
+  "//third_party/protobuf/*",
+  "//src/virtualization/third_party/*",
+  "//src/connectivity/bluetooth/testing/pandora/bt-pandora-server:*",
+  "//src/performance/experimental/profiler/samples_to_pprof:*",
+  "//src/virtualization/lib/*",
   "//tools/fidlcat/*",
-  "//tools/integration/*",
-  "//tools/testing/resultdb:*",
-  "//tools/virtual_device/*",
-  "//vendor/google/*",
-  "//vendor/third_party/*",
+  "//third_party/perfetto/*",
+  "//src/lib/fidl_codec:*",
+  "//src/virtualization/bin/termina_guest_manager:*",
+  "//src/sensors/playback/*",
 ]
 
 config("protobuf_config") {
@@ -119,6 +109,7 @@ config("using_proto") {
 }
 
 static_library("protobuf_lite") {
+  visibility = visibility_protobuf
   sources = [
     "src/google/protobuf/any_lite.cc",
     "src/google/protobuf/arena.cc",
@@ -280,6 +271,7 @@ static_library("protobuf_lite") {
 # specify the LITE_RUNTIME option. The protocol compiler itself (protoc) falls
 # into that category.
 static_library("protobuf_full") {
+  visibility = visibility_protobuf
   sources = [
     "src/google/protobuf/any.cc",
     "src/google/protobuf/any.pb.cc",
