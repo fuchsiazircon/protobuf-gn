@@ -16,6 +16,23 @@
       "message": "I see the chained cls are:\n1. add //src/starnix/lib/perfetto\n2. remove //src/starnix/modules/perfetto-consumer\n\nIf the migration need to be done in the middle, please make sure you update the protobuf-gn pin in integration so that 1) is rolled into Fuchsia. Then perform the soft transition.\n\nAfter migration done, also update the protobuf-gn pin in integration so that 2) is rolled into Fuchsia.",
       "revId": "51f43e9dc4dd91ea74fdbb6f4582b52c8f29779e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae15b871_2cfba372",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 62394
+      },
+      "writtenOn": "2024-12-19T02:45:31Z",
+      "side": 1,
+      "message": "Successful integration-patch https://turquoise-internal-review.git.corp.google.com/c/integration/+/922130",
+      "revId": "51f43e9dc4dd91ea74fdbb6f4582b52c8f29779e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
