@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "551281bb_c9b53c99",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 62394
+      },
+      "writtenOn": "2024-12-20T17:09:03Z",
+      "side": 1,
+      "message": "fxr/1176692 has now land.\n\nmake-integration-patch ran at tqr/922660",
+      "revId": "9243eb7bdc7c62c3f2cf9eda46a2d03ff8f7f5ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

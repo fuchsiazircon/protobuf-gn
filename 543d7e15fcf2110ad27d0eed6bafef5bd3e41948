@@ -33,6 +33,24 @@
       "message": "Please wait https://fuchsia-review.git.corp.google.com/c/protobuf-gn/+/1176912 merged. Then rebase your change, run fx make-integration-patch to check your change.\n\nOnce the patch pass GI, you can update the protobuf-gn pin in the integration repo.",
       "revId": "543d7e15fcf2110ad27d0eed6bafef5bd3e41948",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1eedbe23_60bcf67e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 62394
+      },
+      "writtenOn": "2024-12-20T17:09:03Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "28ccb537_18771cb4",
+      "revId": "543d7e15fcf2110ad27d0eed6bafef5bd3e41948",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
