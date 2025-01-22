@@ -39,6 +39,24 @@
       "message": "Is https://fxrev.dev/1191112 a prerequisite of updating protobuf to v28.0? i.e. can https://fxrev.dev/1191112 be submitted first?",
       "revId": "49ca948ceeaea44d24a2646d4012a986f056e0d4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c15fb81_70336161",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37018
+      },
+      "writtenOn": "2025-01-22T16:59:42Z",
+      "side": 1,
+      "message": "Unfortunately, this is a breaking change so all 3 CLs need to be submitted at the same time, and will require closing the tree temporarily with the coordination of build gardeners.\n\nThe result has been tested successfully at tqr/930474 (latest patch is just checking for rebases).\n\nFor now, I am just trying to get all CLs approved :-)",
+      "parentUuid": "a3ca9c73_97b5e225",
+      "revId": "49ca948ceeaea44d24a2646d4012a986f056e0d4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
