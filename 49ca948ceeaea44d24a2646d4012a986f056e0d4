@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "10224dcf_ac905e08",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2025-01-22T16:47:40Z",
+      "side": 1,
+      "message": "This one can be submitted first since the protobuf-gn does not have an auto roller. In the integration.git commit, update the protobuf-gn commit hash to this change as well as the //third_party/protobuf to v28.",
+      "range": {
+        "startLine": 13,
+        "startChar": 11,
+        "endLine": 17,
+        "endChar": 27
+      },
+      "revId": "49ca948ceeaea44d24a2646d4012a986f056e0d4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3ca9c73_97b5e225",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2025-01-22T16:47:40Z",
+      "side": 1,
+      "message": "Is https://fxrev.dev/1191112 a prerequisite of updating protobuf to v28.0? i.e. can https://fxrev.dev/1191112 be submitted first?",
+      "revId": "49ca948ceeaea44d24a2646d4012a986f056e0d4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
