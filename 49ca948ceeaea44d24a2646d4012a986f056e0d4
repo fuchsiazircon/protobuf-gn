@@ -57,6 +57,24 @@
       "parentUuid": "a3ca9c73_97b5e225",
       "revId": "49ca948ceeaea44d24a2646d4012a986f056e0d4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0c44535_c6cc4cd9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2025-01-22T17:56:42Z",
+      "side": 1,
+      "message": "Let me confirm my understanding of the case:\nRolling only protobuf 28.0 + protobuf-gn breaks the pigweed version that is currently in-tree, so made https://fxrev.dev/1188392 to support protobuf 28.0\n\nhttps://fxrev.dev/1188392 should submitted with the protobuf 28.0 roll together, so requires a breaking change.\n\nI believe submitting this cl won\u0027t break anything since this code change is only in the repo, not rolled to Fuchsia yet. It should be the integration.git rolling cl requires the breaking change. third_party/protobuf and protobuf-gn pin should updated together in tqr/930470.\n\nMade this statement just based on my past experience of updating protobuf (tqr/906797), I may not fully get the current state of pigweed.",
+      "parentUuid": "5c15fb81_70336161",
+      "revId": "49ca948ceeaea44d24a2646d4012a986f056e0d4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
