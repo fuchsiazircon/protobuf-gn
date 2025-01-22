@@ -75,6 +75,24 @@
       "parentUuid": "5c15fb81_70336161",
       "revId": "49ca948ceeaea44d24a2646d4012a986f056e0d4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c27f2668_1897b140",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37018
+      },
+      "writtenOn": "2025-01-22T20:33:51Z",
+      "side": 1,
+      "message": "I think you are correct. Double checking, it should be possible to submit this CL directly in the protobuf-gn repository, since the new version will not be rolled unless integration.git/fuchsia/third_party/flower changes the corresponding revision. I will update the commit message to reflect this.",
+      "parentUuid": "e0c44535_c6cc4cd9",
+      "revId": "49ca948ceeaea44d24a2646d4012a986f056e0d4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
