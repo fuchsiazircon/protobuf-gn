@@ -16,6 +16,23 @@
       "message": "LGTM w/ Anivia\u0027s approval",
       "revId": "4a865f8cf4fbb60c3cd190f36bb3ef5b4cb2eff5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c5a8bc91_15076141",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2025-03-27T15:54:45Z",
+      "side": 1,
+      "message": "LGTM! Just FYI, the change need to be manually rolled to fuchsia once merged.",
+      "revId": "4a865f8cf4fbb60c3cd190f36bb3ef5b4cb2eff5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
