@@ -33,6 +33,24 @@
       "message": "LGTM! Just FYI, the change need to be manually rolled to fuchsia once merged.",
       "revId": "dfda357494cce1afa4586884b231da7d1a8f0363",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "91e55edd_a7689446",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29774
+      },
+      "writtenOn": "2025-03-31T19:46:34Z",
+      "side": 1,
+      "message": "Just update the pin in //integration/fuchsia/third_party/flower, right?",
+      "parentUuid": "94685943_60b6d497",
+      "revId": "dfda357494cce1afa4586884b231da7d1a8f0363",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
