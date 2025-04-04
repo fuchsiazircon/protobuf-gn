@@ -33,6 +33,23 @@
       "message": "Note this target is already in the above `visibility_protobuf` list.",
       "revId": "218d6547b1a380b14b42247d1c70308e0efd2fcc",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5fb1e861_0cf88de6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2025-04-04T21:43:00Z",
+      "side": 1,
+      "message": "LGTM! Just FYI, the change need to be manually rolled to fuchsia once merged.",
+      "revId": "218d6547b1a380b14b42247d1c70308e0efd2fcc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
