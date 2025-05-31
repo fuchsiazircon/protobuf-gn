@@ -1,0 +1,39 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7cd71e0c_0c591e7c",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2025-05-31T01:02:31Z",
+      "side": 1,
+      "message": "nit: too many leading spaces",
+      "fixSuggestions": [
+        {
+          "fixId": "4c23c5d6_e0faf26b",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "BUILD.gn",
+              "range": {
+                "startLine": 61,
+                "startChar": 0,
+                "endLine": 62,
+                "endChar": 0
+              },
+              "replacement": "  \"//src/developer/ffx/lib/profiler:*\",\n"
+            }
+          ]
+        }
+      ],
+      "revId": "f5659c4905d0813014030d5170419046f371dddc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
