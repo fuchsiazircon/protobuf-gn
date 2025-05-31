@@ -34,6 +34,42 @@
       ],
       "revId": "f5659c4905d0813014030d5170419046f371dddc",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f091522d_c92ca547",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 3767293
+      },
+      "writtenOn": "2025-05-31T01:03:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7cd71e0c_0c591e7c",
+      "revId": "f5659c4905d0813014030d5170419046f371dddc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b934efd7_1bf31fc0",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 3767293
+      },
+      "writtenOn": "2025-05-31T01:03:10Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "7cd71e0c_0c591e7c",
+      "revId": "f5659c4905d0813014030d5170419046f371dddc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
