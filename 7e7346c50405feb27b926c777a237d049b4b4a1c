@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4b8c788_f564a983",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 9
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-06-04T01:21:36Z",
+      "side": 1,
+      "message": "nit: please split commit message lines",
+      "revId": "7e7346c50405feb27b926c777a237d049b4b4a1c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "128944b6_02dba350",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 9
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-06-04T01:21:36Z",
+      "side": 1,
+      "message": "Use the open source link as opposed to the corp link:  https://fuchsia-review.googlesource.com/",
+      "range": {
+        "startLine": 10,
+        "startChar": 82,
+        "endLine": 10,
+        "endChar": 86
+      },
+      "revId": "7e7346c50405feb27b926c777a237d049b4b4a1c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d6c1670_27c47366",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-06-04T01:21:36Z",
+      "side": 1,
+      "message": "Mostly LGTM",
+      "revId": "7e7346c50405feb27b926c777a237d049b4b4a1c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "273104ad_61e2e725",
+        "filename": "BUILD.gn",
+        "patchSetId": 9
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-06-04T01:21:36Z",
+      "side": 1,
+      "message": "Will you add the steps you ran to generate this file to the commit message?",
+      "revId": "7e7346c50405feb27b926c777a237d049b4b4a1c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
