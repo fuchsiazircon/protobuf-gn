@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "899e4691_8b1d7b4f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 9
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2025-06-04T15:36:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c4b8c788_f564a983",
+      "revId": "7e7346c50405feb27b926c777a237d049b4b4a1c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "128944b6_02dba350",
@@ -31,6 +49,30 @@
       "writtenOn": "2025-06-04T01:21:36Z",
       "side": 1,
       "message": "Use the open source link as opposed to the corp link:  https://fuchsia-review.googlesource.com/",
+      "range": {
+        "startLine": 10,
+        "startChar": 82,
+        "endLine": 10,
+        "endChar": 86
+      },
+      "revId": "7e7346c50405feb27b926c777a237d049b4b4a1c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e363a34a_9181b81b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 9
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2025-06-04T15:36:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "128944b6_02dba350",
       "range": {
         "startLine": 10,
         "startChar": 82,
@@ -71,6 +113,24 @@
       "writtenOn": "2025-06-04T01:21:36Z",
       "side": 1,
       "message": "Will you add the steps you ran to generate this file to the commit message?",
+      "revId": "7e7346c50405feb27b926c777a237d049b4b4a1c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64e66ba6_0a8fb888",
+        "filename": "BUILD.gn",
+        "patchSetId": 9
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2025-06-04T15:36:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "273104ad_61e2e725",
       "revId": "7e7346c50405feb27b926c777a237d049b4b4a1c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
