@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c2a7047_f43bbc2f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2025-06-18T21:41:29Z",
+      "side": 1,
+      "message": "Thanks, I wasn\u0027t aware of this process.  I think it would be helpful to also add this as a note in the README.md to hopefully catch this easier",
+      "revId": "310fcd4757a066435067f75cfedfffe4723e6bd9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
